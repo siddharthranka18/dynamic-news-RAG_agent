@@ -1,0 +1,15 @@
+# Security
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Vector Databases
+vector_db/
+groq_db/
